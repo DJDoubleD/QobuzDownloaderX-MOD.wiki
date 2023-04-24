@@ -10,6 +10,11 @@ Just like you login to the Qobuz app or website, enter your email and password i
 
 If you, for some reason, can't log in with your normal credentials, you can click on the `Can't log in? Click here` label under the `Login` button and [login using the alternative way](../Logging-In-(The-Alternate-Way))
 
+## First time set-up
+
+When launching QobuzDownloaderX-MOD for the first time, you will need to select a download folder where you want to save the downloaded files.  
+Just press the `Choose Folder` button and a browser window will open where you can select the base download folder.  
+
 ## Downloading items
 
 When you enter the app, you will find a large textbox at the top of the window in front of the download button.  
