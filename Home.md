@@ -76,5 +76,7 @@ Just enter your search query in the searchfield and press the `Search` button.
 QobuzDownloaderX-MOD will return maximum 15 relevant results directly from the Qobuz service.
 Only the results available in the region of your user will be returned.
 
+![image](https://user-images.githubusercontent.com/34967020/232247962-f6a89535-fbb7-4117-a919-a4d68485ebee.png)
+
 You can use the links in the result rows to preview the items in either the Qobuz web player or store (if available).
 Clicking the `Download` button in a result row will automatically start the download and close the search form.
