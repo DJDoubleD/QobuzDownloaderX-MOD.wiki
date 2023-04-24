@@ -36,32 +36,32 @@ Your link should look like one of the examples below.
 https://play.qobuz.com/track/<TrackId>
 ````
 
-#### Albums:
+#### Albums
 
 ````html
 https://play.qobuz.com/album/<AlbumId>
 https://www.qobuz.com/<CountryCode>/album/<AlbumSlug>/<AlbumId>
 ````
 
-#### Artists:
+#### Artists
 
 ````html
 https://play.qobuz.com/artist/<ArtistId>
 ````
 
-#### Labels:
+#### Labels
 
 ````html
 https://play.qobuz.com/label/<LabelId>
 ````
 
-#### Playlists:
+#### Playlists
 
 ````html
 https://play.qobuz.com/playlist/<PlaylistId>
 ````
 
-#### User Favorite Albums:
+#### User Favorite Albums
 
 ````html
 https://play.qobuz.com/user/library/favorites/albums
