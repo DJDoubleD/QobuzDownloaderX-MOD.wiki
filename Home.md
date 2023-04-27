@@ -17,7 +17,7 @@ Just press the `Choose Folder` button and a browser window will open where you c
 
 ## Downloading items
 
-When you enter the app, you will find a large textbox at the top of the window in front of the download button.  
+When you enter the app, you will find a large textbox titled "Qobuz link" at the top of the window (in front of the download button).  
 This field is used to enter the links to the items to be downloaded.
 
 The application currently supports downloading `tracks`, `albums`, `artist`, `labels`, `playlists` & `user favorite albums`.  
