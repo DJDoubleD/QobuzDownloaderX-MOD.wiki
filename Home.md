@@ -67,6 +67,18 @@ https://play.qobuz.com/playlist/<PlaylistId>
 https://play.qobuz.com/user/library/favorites/albums
 ````
 
+#### User Favorite Artists
+
+````html
+https://play.qobuz.com/user/library/favorites/artists
+````
+
+#### User Favorite Tracks
+
+````html
+https://play.qobuz.com/user/library/favorites/tracks
+````
+
 ## Integrated search
 
 QobuzDownloaderX-MOD offers an integrated search function so you don't have to leave the app to find and download what you want.
