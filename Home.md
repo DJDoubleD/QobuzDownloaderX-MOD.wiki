@@ -22,9 +22,10 @@ This field is used to enter the links to the items to be downloaded.
 
 The application currently supports downloading `tracks`, `albums`, `artist`, `labels`, `playlists` & `user favorite albums`.  
 You can open the item that you want to download in the [Qobuz Webplayer](https://play.qobuz.com/), copy the url and paste it in the app.  
-For albums, store links from the [Qobuz webstore](https://www.qobuz.com/us-en/shop) should also work.
+For albums, artists & labels, store links from the [Qobuz webstore](https://www.qobuz.com/us-en/shop) should also work.
 
-Once you entered a valid link, just press the `Download`button to start downloading the requested items.
+Once you entered a valid link, just press the `Download` button to start downloading the requested items.  
+When a download is in progress, you can stop the download job by pressing the `Stop Download` button.
 
 ### Supported link examples
 
@@ -47,12 +48,14 @@ https://www.qobuz.com/<CountryCode>/album/<AlbumSlug>/<AlbumId>
 
 ````html
 https://play.qobuz.com/artist/<ArtistId>
+https://www.qobuz.com/<CountryCode>/interpreter/<slug>/<ArtistId>
 ````
 
 #### Labels
 
 ````html
 https://play.qobuz.com/label/<LabelId>
+https://www.qobuz.com/<CountryCode>/label/<slug>/download-streaming-albums/<LabelId>
 ````
 
 #### Playlists
