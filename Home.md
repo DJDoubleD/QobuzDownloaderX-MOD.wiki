@@ -37,12 +37,17 @@ Your link should look like one of the examples below.
 https://play.qobuz.com/track/<TrackId>
 ````
 
+Example: <https://play.qobuz.com/track/193506760>
+
 #### Albums
 
 ````html
 https://play.qobuz.com/album/<AlbumId>
 https://www.qobuz.com/<CountryCode>/album/<AlbumSlug>/<AlbumId>
 ````
+
+Examples: <https://play.qobuz.com/album/eeoc0adqjm94a>  
+<https://www.qobuz.com/us-en/album/im-good-blue-david-guetta-bebe-rexha/eeoc0adqjm94a>
 
 #### Artists
 
@@ -51,12 +56,18 @@ https://play.qobuz.com/artist/<ArtistId>
 https://www.qobuz.com/<CountryCode>/interpreter/<slug>/<ArtistId>
 ````
 
+Examples: <https://play.qobuz.com/artist/686983>  
+<https://www.qobuz.com/us-en/interpreter/bebe-rexha/686983>
+
 #### Labels
 
 ````html
 https://play.qobuz.com/label/<LabelId>
 https://www.qobuz.com/<CountryCode>/label/<slug>/download-streaming-albums/<LabelId>
 ````
+
+Examples: <https://play.qobuz.com/label/49020>  
+<https://www.qobuz.com/us-en/label/parlophone-uk/download-streaming-albums/49020>
 
 #### Playlists
 
