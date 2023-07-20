@@ -8,7 +8,7 @@ _It is a work in progress, screenshots might be added later._
 By default, you can login to the app with your normal Qobuz account credentials.
 Just like you login to the Qobuz app or website, enter your email and password in the designated textboxes and press the `Login` button.
 
-If you, for some reason, can't log in with your normal credentials, you can click on the `Can't log in? Click here` label under the `Login` button and [login using the alternative way](../Logging-In-(The-Alternate-Way))
+If you, for some reason, can't log in with your normal credentials, you can click on the `Can't log in? Click here` label under the `Login` button and [login using the alternative way](../wiki/Logging-In-(The-Alternate-Way))
 
 ## First time set-up
 
