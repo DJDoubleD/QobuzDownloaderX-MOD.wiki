@@ -14,6 +14,7 @@ If you, for some reason, can't log in with your normal credentials, you can clic
 
 When launching QobuzDownloaderX-MOD for the first time, you will need to select a download folder where you want to save the downloaded files.  
 Just press the `Choose Folder` button and a browser window will open where you can select the base download folder.  
+If you want to make use of the build-in Long Paths support (for paths longer then 260 characters), please refer to the [Version 1.2.5.0 Release Notes](https://github.com/DJDoubleD/QobuzDownloaderX-MOD/releases/tag/1.2.5.0) for instructions.
 
 ## Downloading items
 
