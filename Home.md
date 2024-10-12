@@ -18,6 +18,8 @@ By default, QobuzDownloaderX-MOD will fetch the App Id and App Secret values it 
 You can open the settings screen by clicking the gear icon in the top right (6).
 
 ![QobuzDownloaderX-MOD Settings Screen](./../../blob/master/-assets/Settings_screen.png?raw=true)
+![QobuzDownloaderX-MOD Settings Screen](./-assets/Settings_screen.png?raw=true)
+![QobuzDownloaderX-MOD Settings Screen](./../../-assets/Settings_screen.png?raw=true)
 
 In the settings screen, you can enter the App Id and App Secret values for which your Token is valid.
 By saving these values and exiting the settings screen, QobuzDownloaderX-MOD will use the given values instead of retrieving the most recent ones.
